@@ -1,0 +1,11 @@
+id,timestamp,user,user_location,text
+1,2025-10-20 08:12:00,alice,New Delhi,"I have a fever and headache since last night."
+2,2025-10-20 09:05:00,bob,New Delhi,"Lots of people coughing in the office today, weird."
+3,2025-10-21 10:00:00,charlie,New Delhi,"Anyone else with sore throat? Feeling awful."
+4,2025-10-21 11:30:00,diana,New Delhi,"My kid has high fever and vomiting, took to clinic."
+5,2025-10-22 07:50:00,eric,Mumbai,"Got a fever, home resting."
+6,2025-10-25 06:20:00,farah,New Delhi,"Many are saying there's a flu going around at the market."
+7,2025-10-25 07:30:00,geeta,New Delhi,"Severe cough and breathless after climbing stairs."
+8,2025-10-26 08:00:00,harsh,Mumbai,"Headache and nausea today."
+9,2025-10-26 09:15:00,isha,New Delhi,"I smell like I've lost my sense of smell, maybe COVID?"
+10,2025-10-26 10:20:00,jon,Mumbai,"Just diarrhoea and vomiting, anyone else?"
